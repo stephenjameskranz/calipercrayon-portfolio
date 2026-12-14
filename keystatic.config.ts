@@ -8,7 +8,7 @@ export default config({
   storage:
     process.env.NODE_ENV === 'development'
       ? { kind: 'local' }
-      : { kind: 'github', repo: { owner: 'paigesaez', name: 'cc-portfolio' } },
+      : { kind: 'github', repo: { owner: 'stephenjameskranz', name: 'calipercrayon-portfolio' } },
   ui: { brand: { name: 'Caliper & Crayon' } },
   collections: {
     projects: collection({
